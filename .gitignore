@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+obj_old/
+packages/
+*.user
+*.suo
+*.cache
+*.pdb
+
+# Database backup
+*.bak
+*.mdf
+*.ldf
+*.trn
+
+# Backup and compressed files
+08_Backup/
+09_Submission/
+*.zip
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+~$*
+
+# Local secrets
+.env
+.env.*
+*.pfx
+*.snk

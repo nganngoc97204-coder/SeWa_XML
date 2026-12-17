@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    HE THONG QUAN LY BAN HANG THOI TRANG SEWA
+    Mon hoc: Cong nghe XML
+    File: SanPham.xsd
+    Chuc nang: Kiem tra du lieu san pham va bien the
+-->
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- 1. Kieu du lieu ma san pham -->
+    <xs:simpleType name="MaSanPhamType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="SP[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 2. Kieu du lieu ma danh muc -->
+    <xs:simpleType name="MaDanhMucType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="DM[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 3. Kieu du lieu ma bien the -->
+    <xs:simpleType name="MaBienTheType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="BT[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 4. Kieu du lieu trang thai -->
+    <xs:simpleType name="TrangThaiType">
+        <xs:restriction base="xs:integer">
+            <xs:enumeration value="0"/>
+            <xs:enumeration value="1"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 5. Kieu du lieu tien te -->
+    <xs:simpleType name="TienTeType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0"/>
+            <xs:fractionDigits value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 6. Kieu chuoi khong rong -->
+    <xs:simpleType name="ChuoiKhongRongType">
+        <xs:restriction base="xs:token">
+            <xs:minLength value="1"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 7. Cau truc bien the san pham -->
+    <xs:complexType name="BienTheType">
+        <xs:sequence>
+
+            <xs:element name="KichThuoc"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="MauSac"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="GiaNhap"
+                        type="TienTeType"/>
+
+            <xs:element name="GiaBan"
+                        type="TienTeType"/>
+
+            <xs:element name="SoLuongTon"
+                        type="xs:nonNegativeInteger"/>
+
+            <xs:element name="TrangThai"
+                        type="TrangThaiType"/>
+
+        </xs:sequence>
+
+        <xs:attribute name="MaBT"
+                      type="MaBienTheType"
+                      use="required"/>
+
+    </xs:complexType>
+
+    <!-- 8. Cau truc danh sach bien the -->
+    <xs:complexType name="DanhSachBienTheType">
+        <xs:sequence>
+
+            <xs:element name="BienThe"
+                        type="BienTheType"
+                        minOccurs="0"
+                        maxOccurs="unbounded"/>
+
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- 9. Cau truc san pham -->
+    <xs:complexType name="SanPhamType">
+        <xs:sequence>
+
+            <xs:element name="TenSP"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="ChatLieu"
+                        type="xs:string"
+                        minOccurs="0"/>
+
+            <xs:element name="GioiTinh"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="MoTa"
+                        type="xs:string"
+                        minOccurs="0"/>
+
+            <xs:element name="HinhAnh"
+                        type="xs:string"
+                        minOccurs="0"/>
+
+            <xs:element name="NgayTao"
+                        type="xs:dateTime"/>
+
+            <xs:element name="TrangThai"
+                        type="TrangThaiType"/>
+
+            <xs:element name="DanhSachBienThe"
+                        type="DanhSachBienTheType"/>
+
+        </xs:sequence>
+
+        <xs:attribute name="MaSP"
+                      type="MaSanPhamType"
+                      use="required"/>
+
+        <xs:attribute name="MaDM"
+                      type="MaDanhMucType"
+                      use="required"/>
+
+    </xs:complexType>
+
+    <!-- 10. Cau truc danh sach san pham -->
+    <xs:element name="DanhSachSanPham">
+
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="SanPham"
+                            type="SanPhamType"
+                            minOccurs="0"
+                            maxOccurs="unbounded"/>
+
+            </xs:sequence>
+        </xs:complexType>
+
+        <!-- Khong trung ma san pham -->
+        <xs:unique name="UniqueMaSanPham">
+            <xs:selector xpath="SanPham"/>
+            <xs:field xpath="@MaSP"/>
+        </xs:unique>
+
+        <!-- Khong trung ma bien the -->
+        <xs:unique name="UniqueMaBienThe">
+            <xs:selector
+                xpath="SanPham/DanhSachBienThe/BienThe"/>
+            <xs:field xpath="@MaBT"/>
+        </xs:unique>
+
+    </xs:element>
+
+</xs:schema>

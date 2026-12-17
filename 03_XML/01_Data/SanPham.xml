@@ -1,0 +1,707 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../03_XSLT/SanPham.xslt"?>
+
+<DanhSachSanPham
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../02_XSD/SanPham.xsd">
+  <SanPham MaSP="SP001" MaDM="DM001">
+    <TenSP>Áo sơ mi lụa Aurora</TenSP>
+    <ChatLieu>Lụa</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Áo sơ mi mềm mại, thanh lịch</MoTa>
+    <HinhAnh>Images/SP001.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT001">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <GiaNhap>150000.00</GiaNhap>
+        <GiaBan>329000.00</GiaBan>
+        <SoLuongTon>18</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT002">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <GiaNhap>150000.00</GiaNhap>
+        <GiaBan>329000.00</GiaBan>
+        <SoLuongTon>19</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT003">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <GiaNhap>150000.00</GiaNhap>
+        <GiaBan>329000.00</GiaBan>
+        <SoLuongTon>20</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP002" MaDM="DM001">
+    <TenSP>Áo kiểu Bella</TenSP>
+    <ChatLieu>Cotton pha</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Áo kiểu cổ vuông nữ tính</MoTa>
+    <HinhAnh>Images/SP002.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT004">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>130000.00</GiaNhap>
+        <GiaBan>289000.00</GiaBan>
+        <SoLuongTon>19</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT005">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>130000.00</GiaNhap>
+        <GiaBan>289000.00</GiaBan>
+        <SoLuongTon>19</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT006">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>130000.00</GiaNhap>
+        <GiaBan>289000.00</GiaBan>
+        <SoLuongTon>20</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP003" MaDM="DM001">
+    <TenSP>Áo thun Essential</TenSP>
+    <ChatLieu>Cotton</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Áo thun cơ bản, thoáng mát</MoTa>
+    <HinhAnh>Images/SP003.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT007">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>80000.00</GiaNhap>
+        <GiaBan>199000.00</GiaBan>
+        <SoLuongTon>20</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT008">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>80000.00</GiaNhap>
+        <GiaBan>199000.00</GiaBan>
+        <SoLuongTon>19</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT009">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>80000.00</GiaNhap>
+        <GiaBan>199000.00</GiaBan>
+        <SoLuongTon>20</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP004" MaDM="DM002">
+    <TenSP>Quần tây Grace</TenSP>
+    <ChatLieu>Tuyết mưa</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Quần tây ống rộng thanh lịch</MoTa>
+    <HinhAnh>Images/SP004.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT010">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>200000.00</GiaNhap>
+        <GiaBan>429000.00</GiaBan>
+        <SoLuongTon>20</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT011">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>200000.00</GiaNhap>
+        <GiaBan>429000.00</GiaBan>
+        <SoLuongTon>19</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT012">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>200000.00</GiaNhap>
+        <GiaBan>429000.00</GiaBan>
+        <SoLuongTon>20</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP005" MaDM="DM002">
+    <TenSP>Quần jeans Classic</TenSP>
+    <ChatLieu>Denim</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Quần jeans dáng suông</MoTa>
+    <HinhAnh>Images/SP005.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT013">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Xanh denim</MauSac>
+        <GiaNhap>220000.00</GiaNhap>
+        <GiaBan>459000.00</GiaBan>
+        <SoLuongTon>20</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT014">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Xanh denim</MauSac>
+        <GiaNhap>220000.00</GiaNhap>
+        <GiaBan>459000.00</GiaBan>
+        <SoLuongTon>19</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT015">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Xanh denim</MauSac>
+        <GiaNhap>220000.00</GiaNhap>
+        <GiaBan>459000.00</GiaBan>
+        <SoLuongTon>20</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP006" MaDM="DM003">
+    <TenSP>Chân váy Luna</TenSP>
+    <ChatLieu>Polyester</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Chân váy midi xếp ly</MoTa>
+    <HinhAnh>Images/SP006.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT016">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>160000.00</GiaNhap>
+        <GiaBan>349000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT017">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>160000.00</GiaNhap>
+        <GiaBan>349000.00</GiaBan>
+        <SoLuongTon>14</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT018">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>160000.00</GiaNhap>
+        <GiaBan>349000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP007" MaDM="DM003">
+    <TenSP>Chân váy Muse</TenSP>
+    <ChatLieu>Tuyết mưa</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Chân váy chữ A trẻ trung</MoTa>
+    <HinhAnh>Images/SP007.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT019">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <GiaNhap>140000.00</GiaNhap>
+        <GiaBan>299000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT020">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <GiaNhap>140000.00</GiaNhap>
+        <GiaBan>299000.00</GiaBan>
+        <SoLuongTon>14</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT021">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <GiaNhap>140000.00</GiaNhap>
+        <GiaBan>299000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP008" MaDM="DM004">
+    <TenSP>Đầm Rose</TenSP>
+    <ChatLieu>Voan</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Đầm midi nữ tính</MoTa>
+    <HinhAnh>Images/SP008.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT022">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>280000.00</GiaNhap>
+        <GiaBan>599000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT023">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>280000.00</GiaNhap>
+        <GiaBan>599000.00</GiaBan>
+        <SoLuongTon>14</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT024">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>280000.00</GiaNhap>
+        <GiaBan>599000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP009" MaDM="DM004">
+    <TenSP>Đầm Scarlet</TenSP>
+    <ChatLieu>Satin</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Đầm dự tiệc sang trọng</MoTa>
+    <HinhAnh>Images/SP009.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT025">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <GiaNhap>380000.00</GiaNhap>
+        <GiaBan>799000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT026">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <GiaNhap>380000.00</GiaNhap>
+        <GiaBan>799000.00</GiaBan>
+        <SoLuongTon>14</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT027">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <GiaNhap>380000.00</GiaNhap>
+        <GiaBan>799000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP010" MaDM="DM004">
+    <TenSP>Đầm Audrey</TenSP>
+    <ChatLieu>Crepe</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Đầm công sở thanh lịch</MoTa>
+    <HinhAnh>Images/SP010.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT028">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>260000.00</GiaNhap>
+        <GiaBan>549000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT029">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>260000.00</GiaNhap>
+        <GiaBan>549000.00</GiaBan>
+        <SoLuongTon>14</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT030">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>260000.00</GiaNhap>
+        <GiaBan>549000.00</GiaBan>
+        <SoLuongTon>15</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP011" MaDM="DM005">
+    <TenSP>Blazer Victoria</TenSP>
+    <ChatLieu>Tuyết mưa</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Áo blazer dáng hiện đại</MoTa>
+    <HinhAnh>Images/SP011.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT031">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>330000.00</GiaNhap>
+        <GiaBan>699000.00</GiaBan>
+        <SoLuongTon>12</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT032">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>330000.00</GiaNhap>
+        <GiaBan>699000.00</GiaBan>
+        <SoLuongTon>11</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT033">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>330000.00</GiaNhap>
+        <GiaBan>699000.00</GiaBan>
+        <SoLuongTon>12</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP012" MaDM="DM005">
+    <TenSP>Cardigan Lily</TenSP>
+    <ChatLieu>Len dệt kim</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Áo khoác len mềm mại</MoTa>
+    <HinhAnh>Images/SP012.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT034">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>12</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT035">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>11</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT036">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>12</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP013" MaDM="DM006">
+    <TenSP>Set Chanelle</TenSP>
+    <ChatLieu>Tweed</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Set áo khoác và chân váy</MoTa>
+    <HinhAnh>Images/SP013.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT037">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>420000.00</GiaNhap>
+        <GiaBan>899000.00</GiaBan>
+        <SoLuongTon>12</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT038">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>420000.00</GiaNhap>
+        <GiaBan>899000.00</GiaBan>
+        <SoLuongTon>11</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT039">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>420000.00</GiaNhap>
+        <GiaBan>899000.00</GiaBan>
+        <SoLuongTon>12</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP014" MaDM="DM006">
+    <TenSP>Set Harmony</TenSP>
+    <ChatLieu>Linen</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Set áo và quần đồng bộ</MoTa>
+    <HinhAnh>Images/SP014.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT040">
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>300000.00</GiaNhap>
+        <GiaBan>649000.00</GiaBan>
+        <SoLuongTon>12</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT041">
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>300000.00</GiaNhap>
+        <GiaBan>649000.00</GiaBan>
+        <SoLuongTon>11</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT042">
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>300000.00</GiaNhap>
+        <GiaBan>649000.00</GiaBan>
+        <SoLuongTon>12</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP015" MaDM="DM007">
+    <TenSP>Túi xách Ruby</TenSP>
+    <ChatLieu>Da PU</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Túi xách tay sang trọng</MoTa>
+    <HinhAnh>Images/SP015.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT043">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <GiaNhap>230000.00</GiaNhap>
+        <GiaBan>499000.00</GiaBan>
+        <SoLuongTon>25</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT044">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <GiaNhap>230000.00</GiaNhap>
+        <GiaBan>499000.00</GiaBan>
+        <SoLuongTon>24</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT045">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Nâu</MauSac>
+        <GiaNhap>230000.00</GiaNhap>
+        <GiaBan>499000.00</GiaBan>
+        <SoLuongTon>25</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP016" MaDM="DM007">
+    <TenSP>Túi đeo vai Chloe</TenSP>
+    <ChatLieu>Da PU</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Túi đeo vai tối giản</MoTa>
+    <HinhAnh>Images/SP016.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT046">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>25</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT047">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>24</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT048">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>25</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP017" MaDM="DM008">
+    <TenSP>Giày cao gót Elegance</TenSP>
+    <ChatLieu>Da tổng hợp</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Giày cao gót thanh lịch</MoTa>
+    <HinhAnh>Images/SP017.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT049">
+        <KichThuoc>36</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>260000.00</GiaNhap>
+        <GiaBan>549000.00</GiaBan>
+        <SoLuongTon>18</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT050">
+        <KichThuoc>37</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>260000.00</GiaNhap>
+        <GiaBan>549000.00</GiaBan>
+        <SoLuongTon>17</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT051">
+        <KichThuoc>38</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>260000.00</GiaNhap>
+        <GiaBan>549000.00</GiaBan>
+        <SoLuongTon>18</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP018" MaDM="DM008">
+    <TenSP>Giày búp bê Daisy</TenSP>
+    <ChatLieu>Da tổng hợp</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Giày búp bê nữ tính</MoTa>
+    <HinhAnh>Images/SP018.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT052">
+        <KichThuoc>36</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>18</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT053">
+        <KichThuoc>37</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>17</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT054">
+        <KichThuoc>38</KichThuoc>
+        <MauSac>Be</MauSac>
+        <GiaNhap>180000.00</GiaNhap>
+        <GiaBan>399000.00</GiaBan>
+        <SoLuongTon>18</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP019" MaDM="DM009">
+    <TenSP>Khăn lụa Flora</TenSP>
+    <ChatLieu>Lụa</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Khăn lụa họa tiết hoa</MoTa>
+    <HinhAnh>Images/SP019.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT055">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Hồng</MauSac>
+        <GiaNhap>60000.00</GiaNhap>
+        <GiaBan>159000.00</GiaBan>
+        <SoLuongTon>24</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT056">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <GiaNhap>60000.00</GiaNhap>
+        <GiaBan>159000.00</GiaBan>
+        <SoLuongTon>24</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT057">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Xanh</MauSac>
+        <GiaNhap>60000.00</GiaNhap>
+        <GiaBan>159000.00</GiaBan>
+        <SoLuongTon>25</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+  <SanPham MaSP="SP020" MaDM="DM009">
+    <TenSP>Khuyên tai Pearl</TenSP>
+    <ChatLieu>Hợp kim và ngọc trai nhân tạo</ChatLieu>
+    <GioiTinh>Nữ</GioiTinh>
+    <MoTa>Khuyên tai phong cách thanh lịch</MoTa>
+    <HinhAnh>Images/SP020.jpg</HinhAnh>
+    <NgayTao>2026-12-09T11:14:16.9339879</NgayTao>
+    <TrangThai>1</TrangThai>
+    <DanhSachBienThe>
+      <BienThe MaBT="BT058">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <GiaNhap>75000.00</GiaNhap>
+        <GiaBan>189000.00</GiaBan>
+        <SoLuongTon>24</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT059">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Vàng</MauSac>
+        <GiaNhap>75000.00</GiaNhap>
+        <GiaBan>189000.00</GiaBan>
+        <SoLuongTon>24</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+      <BienThe MaBT="BT060">
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Bạc</MauSac>
+        <GiaNhap>75000.00</GiaNhap>
+        <GiaBan>189000.00</GiaBan>
+        <SoLuongTon>24</SoLuongTon>
+        <TrangThai>1</TrangThai>
+      </BienThe>
+    </DanhSachBienThe>
+  </SanPham>
+</DanhSachSanPham>

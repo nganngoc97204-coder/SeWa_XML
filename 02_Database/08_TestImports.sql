@@ -1,0 +1,14 @@
+USE QLThoiTrangSeWa;
+GO
+
+BEGIN TRY
+    EXEC sp_XacNhanNhapHang 'PN001';
+END TRY
+BEGIN CATCH
+    SELECT ERROR_MESSAGE() AS ThongBao;
+END CATCH;
+GO
+
+SELECT SUM(SoLuongTon) AS TongHangTonKho
+FROM BienTheSanPham;
+GO

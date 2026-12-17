@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../03_XSLT/DanhMuc.xslt"?>
+
+<DanhSachDanhMuc
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../02_XSD/DanhMuc.xsd">
+
+  <DanhMuc MaDM="DM001">
+    <TenDM>Áo nữ</TenDM>
+    <MoTa>Áo sơ mi, áo kiểu, áo thun nữ</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+  <DanhMuc MaDM="DM002">
+    <TenDM>Quần nữ</TenDM>
+    <MoTa>Quần jeans, quần tây, quần ống rộng</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+  <DanhMuc MaDM="DM003">
+    <TenDM>Chân váy</TenDM>
+    <MoTa>Chân váy ngắn, dài và xếp ly</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+  <DanhMuc MaDM="DM004">
+    <TenDM>Đầm nữ</TenDM>
+    <MoTa>Đầm công sở, dự tiệc và dạo phố</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+  <DanhMuc MaDM="DM005">
+    <TenDM>Áo khoác</TenDM>
+    <MoTa>Blazer, cardigan và áo khoác nữ</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+  <DanhMuc MaDM="DM006">
+    <TenDM>Set thời trang</TenDM>
+    <MoTa>Bộ trang phục phối sẵn</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+  <DanhMuc MaDM="DM007">
+    <TenDM>Túi xách</TenDM>
+    <MoTa>Túi đeo vai, túi xách tay</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+  <DanhMuc MaDM="DM008">
+    <TenDM>Giày dép</TenDM>
+    <MoTa>Giày cao gót, giày búp bê và sandal</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+  <DanhMuc MaDM="DM009">
+    <TenDM>Phụ kiện</TenDM>
+    <MoTa>Trang sức, khăn lụa và thắt lưng</MoTa>
+    <TrangThai>1</TrangThai>
+  </DanhMuc>
+</DanhSachDanhMuc>

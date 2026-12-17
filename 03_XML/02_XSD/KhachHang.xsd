@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    HE THONG QUAN LY BAN HANG THOI TRANG SEWA
+    Mon hoc: Cong nghe XML
+    File: KhachHang.xsd
+    Chuc nang: Kiem tra du lieu khach hang
+-->
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- 1. Kieu du lieu ma khach hang -->
+    <xs:simpleType name="MaKhachHangType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="KH[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 2. Kieu du lieu ho ten -->
+    <xs:simpleType name="HoTenType">
+        <xs:restriction base="xs:token">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="100"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 3. Kieu du lieu so dien thoai -->
+    <xs:simpleType name="SoDienThoaiType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="0[0-9]{9}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 4. Kieu du lieu email -->
+    <xs:simpleType name="EmailType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[^@\s]+@[^@\s]+\.[^@\s]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 5. Kieu du lieu diem tich luy -->
+    <xs:simpleType name="DiemTichLuyType">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="0"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 6. Cau truc khach hang -->
+    <xs:complexType name="KhachHangType">
+
+        <xs:sequence>
+
+            <xs:element name="HoTen"
+                        type="HoTenType"/>
+
+            <xs:element name="SoDienThoai"
+                        type="SoDienThoaiType"/>
+
+            <xs:element name="Email"
+                        type="EmailType"
+                        minOccurs="0"/>
+
+            <xs:element name="DiemTichLuy"
+                        type="DiemTichLuyType"/>
+
+        </xs:sequence>
+
+        <xs:attribute name="MaKH"
+                      type="MaKhachHangType"
+                      use="required"/>
+
+    </xs:complexType>
+
+    <!-- 7. Cau truc danh sach khach hang -->
+    <xs:element name="DanhSachKhachHang">
+
+        <xs:complexType>
+
+            <xs:sequence>
+
+                <xs:element name="KhachHang"
+                            type="KhachHangType"
+                            minOccurs="0"
+                            maxOccurs="unbounded"/>
+
+            </xs:sequence>
+
+        </xs:complexType>
+
+        <!-- Khong trung ma khach hang -->
+        <xs:unique name="UniqueMaKhachHang">
+            <xs:selector xpath="KhachHang"/>
+            <xs:field xpath="@MaKH"/>
+        </xs:unique>
+
+        <!-- Khong trung so dien thoai -->
+        <xs:unique name="UniqueSoDienThoai">
+            <xs:selector xpath="KhachHang"/>
+            <xs:field xpath="SoDienThoai"/>
+        </xs:unique>
+
+    </xs:element>
+
+</xs:schema>

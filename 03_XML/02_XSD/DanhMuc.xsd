@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    HE THONG QUAN LY BAN HANG THOI TRANG SEWA
+    Mon hoc: Cong nghe XML
+    File: DanhMuc.xsd
+    Chuc nang: Kiem tra cau truc du lieu danh muc
+-->
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Kieu du lieu ma danh muc -->
+    <xs:simpleType name="MaDanhMucType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="DM[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Kieu du lieu trang thai -->
+    <xs:simpleType name="TrangThaiType">
+        <xs:restriction base="xs:integer">
+            <xs:enumeration value="0"/>
+            <xs:enumeration value="1"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Kieu du lieu ten danh muc -->
+    <xs:simpleType name="TenDanhMucType">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="100"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Cau truc danh sach danh muc -->
+    <xs:element name="DanhSachDanhMuc">
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="DanhMuc"
+                            minOccurs="0"
+                            maxOccurs="unbounded">
+
+                    <xs:complexType>
+                        <xs:sequence>
+
+                            <xs:element name="TenDM"
+                                        type="TenDanhMucType"/>
+
+                            <xs:element name="MoTa"
+                                        type="xs:string"
+                                        minOccurs="0"/>
+
+                            <xs:element name="TrangThai"
+                                        type="TrangThaiType"/>
+
+                        </xs:sequence>
+
+                        <xs:attribute name="MaDM"
+                                      type="MaDanhMucType"
+                                      use="required"/>
+
+                    </xs:complexType>
+
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+
+        <!-- Dam bao ma danh muc khong trung lap -->
+        <xs:unique name="UniqueMaDanhMuc">
+            <xs:selector xpath="DanhMuc"/>
+            <xs:field xpath="@MaDM"/>
+        </xs:unique>
+
+    </xs:element>
+
+</xs:schema>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    HE THONG QUAN LY BAN HANG THOI TRANG SEWA
+    Mon hoc: Cong nghe XML
+    File: PhieuNhap.xsd
+    Chuc nang: Kiem tra phieu nhap va chi tiet phieu nhap
+-->
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- 1. Kieu du lieu ma phieu nhap -->
+    <xs:simpleType name="MaPhieuNhapType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="PN[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 2. Kieu du lieu ma nha cung cap -->
+    <xs:simpleType name="MaNhaCungCapType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="NCC[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 3. Kieu du lieu ma nhan vien -->
+    <xs:simpleType name="MaNhanVienType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="NV[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 4. Kieu du lieu ma san pham -->
+    <xs:simpleType name="MaSanPhamType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="SP[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 5. Kieu du lieu ma bien the -->
+    <xs:simpleType name="MaBienTheType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="BT[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 6. Kieu du lieu tien te -->
+    <xs:simpleType name="TienTeType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0"/>
+            <xs:fractionDigits value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 7. Kieu chuoi khong rong -->
+    <xs:simpleType name="ChuoiKhongRongType">
+        <xs:restriction base="xs:token">
+            <xs:minLength value="1"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- 8. Cau truc chi tiet phieu nhap -->
+    <xs:complexType name="ChiTietPhieuNhapType">
+
+        <xs:sequence>
+
+            <xs:element name="TenSP"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="KichThuoc"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="MauSac"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="SoLuong"
+                        type="xs:positiveInteger"/>
+
+            <xs:element name="DonGiaNhap"
+                        type="TienTeType"/>
+
+            <xs:element name="ThanhTien"
+                        type="TienTeType"/>
+
+        </xs:sequence>
+
+        <xs:attribute name="MaBT"
+                      type="MaBienTheType"
+                      use="required"/>
+
+        <xs:attribute name="MaSP"
+                      type="MaSanPhamType"
+                      use="required"/>
+
+    </xs:complexType>
+
+    <!-- 9. Cau truc danh sach chi tiet -->
+    <xs:complexType name="DanhSachChiTietType">
+
+        <xs:sequence>
+
+            <xs:element name="ChiTiet"
+                        type="ChiTietPhieuNhapType"
+                        minOccurs="1"
+                        maxOccurs="unbounded"/>
+
+        </xs:sequence>
+
+    </xs:complexType>
+
+    <!-- 10. Cau truc phieu nhap -->
+    <xs:complexType name="PhieuNhapType">
+
+        <xs:sequence>
+
+            <xs:element name="TenNhaCungCap"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="TenNhanVien"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="NgayNhap"
+                        type="xs:dateTime"/>
+
+            <xs:element name="TongTien"
+                        type="TienTeType"/>
+
+            <xs:element name="TrangThai"
+                        type="ChuoiKhongRongType"/>
+
+            <xs:element name="GhiChu"
+                        type="xs:string"
+                        minOccurs="0"/>
+
+            <xs:element name="DanhSachChiTiet"
+                        type="DanhSachChiTietType"/>
+
+        </xs:sequence>
+
+        <xs:attribute name="MaPN"
+                      type="MaPhieuNhapType"
+                      use="required"/>
+
+        <xs:attribute name="MaNCC"
+                      type="MaNhaCungCapType"
+                      use="required"/>
+
+        <xs:attribute name="MaNV"
+                      type="MaNhanVienType"
+                      use="required"/>
+
+    </xs:complexType>
+
+    <!-- 11. Cau truc danh sach phieu nhap -->
+    <xs:element name="DanhSachPhieuNhap">
+
+        <xs:complexType>
+
+            <xs:sequence>
+
+                <xs:element name="PhieuNhap"
+                            type="PhieuNhapType"
+                            minOccurs="0"
+                            maxOccurs="unbounded">
+
+                    <!-- Khong trung bien the trong mot phieu nhap -->
+                    <xs:unique name="UniqueBienTheTrongPhieuNhap">
+                        <xs:selector xpath="DanhSachChiTiet/ChiTiet"/>
+                        <xs:field xpath="@MaBT"/>
+                    </xs:unique>
+
+                </xs:element>
+
+            </xs:sequence>
+
+        </xs:complexType>
+
+        <!-- Khong trung ma phieu nhap -->
+        <xs:unique name="UniqueMaPhieuNhap">
+            <xs:selector xpath="PhieuNhap"/>
+            <xs:field xpath="@MaPN"/>
+        </xs:unique>
+
+    </xs:element>
+
+</xs:schema>

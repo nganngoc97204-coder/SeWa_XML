@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DanhSachDanhMuc>
+    <DanhMuc MaDM="DM010">
+        <TenDM>Thoi trang the thao</TenDM>
+        <MoTa>Danh muc kiem thu nhap XML</MoTa>
+        <TrangThai>1</TrangThai>
+    </DanhMuc>
+</DanhSachDanhMuc>

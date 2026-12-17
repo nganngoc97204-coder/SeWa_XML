@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachHoaDon>
+  <HoaDon MaHD="HD001" MaKH="KH001" MaNV="NV003">
+    <TenKhachHang>Nguyễn Hà My</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:27:46.5015924</NgayLap>
+    <TongTien>947000.00</TongTien>
+    <GiamGia>47000.00</GiamGia>
+    <ThanhTien>900000.00</ThanhTien>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT001" MaSP="SP001">
+        <TenSP>Áo sơ mi lụa Aurora</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <SoLuong>2</SoLuong>
+        <DonGia>329000.00</DonGia>
+        <ThanhTien>658000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT004" MaSP="SP002">
+        <TenSP>Áo kiểu Bella</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>289000.00</DonGia>
+        <ThanhTien>289000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD002" MaKH="KH002" MaNV="NV003">
+    <TenKhachHang>Trần Ngọc Anh</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>758000.00</TongTien>
+    <GiamGia>20000.00</GiamGia>
+    <ThanhTien>738000.00</ThanhTien>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT002" MaSP="SP001">
+        <TenSP>Áo sơ mi lụa Aurora</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>329000.00</DonGia>
+        <ThanhTien>329000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT011" MaSP="SP004">
+        <TenSP>Quần tây Grace</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>429000.00</DonGia>
+        <ThanhTien>429000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD003" MaKH="KH003" MaNV="NV003">
+    <TenKhachHang>Lê Phương Thảo</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>638000.00</TongTien>
+    <GiamGia>30000.00</GiamGia>
+    <ThanhTien>608000.00</ThanhTien>
+    <PhuongThucThanhToan>Chuyển khoản</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT005" MaSP="SP002">
+        <TenSP>Áo kiểu Bella</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>289000.00</DonGia>
+        <ThanhTien>289000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT017" MaSP="SP006">
+        <TenSP>Chân váy Luna</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>349000.00</DonGia>
+        <ThanhTien>349000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD004" MaKH="KH004" MaNV="NV003">
+    <TenKhachHang>Phạm Bảo Trâm</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>599000.00</TongTien>
+    <GiamGia>0.00</GiamGia>
+    <ThanhTien>599000.00</ThanhTien>
+    <PhuongThucThanhToan>Thẻ</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT023" MaSP="SP008">
+        <TenSP>Đầm Rose</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>599000.00</DonGia>
+        <ThanhTien>599000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD005" MaKH="KH005" MaNV="NV003">
+    <TenKhachHang>Võ Khánh Vy</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>988000.00</TongTien>
+    <GiamGia>50000.00</GiamGia>
+    <ThanhTien>938000.00</ThanhTien>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT026" MaSP="SP009">
+        <TenSP>Đầm Scarlet</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>799000.00</DonGia>
+        <ThanhTien>799000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT058" MaSP="SP020">
+        <TenSP>Khuyên tai Pearl</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>189000.00</DonGia>
+        <ThanhTien>189000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD006" MaKH="KH006" MaNV="NV003">
+    <TenKhachHang>Đặng Minh Châu</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>699000.00</TongTien>
+    <GiamGia>20000.00</GiamGia>
+    <ThanhTien>679000.00</ThanhTien>
+    <PhuongThucThanhToan>Chuyển khoản</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT032" MaSP="SP011">
+        <TenSP>Blazer Victoria</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>699000.00</DonGia>
+        <ThanhTien>699000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD007" MaKH="KH007" MaNV="NV003">
+    <TenKhachHang>Bùi Thanh Hằng</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>1058000.00</TongTien>
+    <GiamGia>50000.00</GiamGia>
+    <ThanhTien>1008000.00</ThanhTien>
+    <PhuongThucThanhToan>Thẻ</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT038" MaSP="SP013">
+        <TenSP>Set Chanelle</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>899000.00</DonGia>
+        <ThanhTien>899000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT055" MaSP="SP019">
+        <TenSP>Khăn lụa Flora</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Hồng</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>159000.00</DonGia>
+        <ThanhTien>159000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD008" MaKH="KH008" MaNV="NV003">
+    <TenKhachHang>Hoàng Tú Anh</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>649000.00</TongTien>
+    <GiamGia>0.00</GiamGia>
+    <ThanhTien>649000.00</ThanhTien>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT041" MaSP="SP014">
+        <TenSP>Set Harmony</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>649000.00</DonGia>
+        <ThanhTien>649000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD009" MaKH="KH009" MaNV="NV003">
+    <TenKhachHang>Đỗ Quỳnh Như</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>688000.00</TongTien>
+    <GiamGia>30000.00</GiamGia>
+    <ThanhTien>658000.00</ThanhTien>
+    <PhuongThucThanhToan>Chuyển khoản</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT044" MaSP="SP015">
+        <TenSP>Túi xách Ruby</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>499000.00</DonGia>
+        <ThanhTien>499000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT059" MaSP="SP020">
+        <TenSP>Khuyên tai Pearl</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Vàng</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>189000.00</DonGia>
+        <ThanhTien>189000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD010" MaKH="KH010" MaNV="NV003">
+    <TenKhachHang>Ngô Gia Linh</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>549000.00</TongTien>
+    <GiamGia>0.00</GiamGia>
+    <ThanhTien>549000.00</ThanhTien>
+    <PhuongThucThanhToan>Thẻ</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT050" MaSP="SP017">
+        <TenSP>Giày cao gót Elegance</TenSP>
+        <KichThuoc>37</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>549000.00</DonGia>
+        <ThanhTien>549000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD011" MaNV="NV003">
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>658000.00</TongTien>
+    <GiamGia>20000.00</GiamGia>
+    <ThanhTien>638000.00</ThanhTien>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT008" MaSP="SP003">
+        <TenSP>Áo thun Essential</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>199000.00</DonGia>
+        <ThanhTien>199000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT014" MaSP="SP005">
+        <TenSP>Quần jeans Classic</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Xanh denim</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>459000.00</DonGia>
+        <ThanhTien>459000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD012" MaKH="KH001" MaNV="NV003">
+    <TenKhachHang>Nguyễn Hà My</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>798000.00</TongTien>
+    <GiamGia>30000.00</GiamGia>
+    <ThanhTien>768000.00</ThanhTien>
+    <PhuongThucThanhToan>Chuyển khoản</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT035" MaSP="SP012">
+        <TenSP>Cardigan Lily</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>399000.00</DonGia>
+        <ThanhTien>399000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT047" MaSP="SP016">
+        <TenSP>Túi đeo vai Chloe</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>399000.00</DonGia>
+        <ThanhTien>399000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD013" MaKH="KH003" MaNV="NV003">
+    <TenKhachHang>Lê Phương Thảo</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>708000.00</TongTien>
+    <GiamGia>20000.00</GiamGia>
+    <ThanhTien>688000.00</ThanhTien>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT029" MaSP="SP010">
+        <TenSP>Đầm Audrey</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>549000.00</DonGia>
+        <ThanhTien>549000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT056" MaSP="SP019">
+        <TenSP>Khăn lụa Flora</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>159000.00</DonGia>
+        <ThanhTien>159000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD014" MaNV="NV003">
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>399000.00</TongTien>
+    <GiamGia>0.00</GiamGia>
+    <ThanhTien>399000.00</ThanhTien>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT053" MaSP="SP018">
+        <TenSP>Giày búp bê Daisy</TenSP>
+        <KichThuoc>37</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>399000.00</DonGia>
+        <ThanhTien>399000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+  <HoaDon MaHD="HD015" MaKH="KH005" MaNV="NV003">
+    <TenKhachHang>Võ Khánh Vy</TenKhachHang>
+    <TenNhanVien>Lê Bảo Ngọc</TenNhanVien>
+    <NgayLap>2026-12-09T11:35:46.8866843</NgayLap>
+    <TongTien>488000.00</TongTien>
+    <GiamGia>20000.00</GiamGia>
+    <ThanhTien>468000.00</ThanhTien>
+    <PhuongThucThanhToan>Thẻ</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <GhiChu />
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT020" MaSP="SP007">
+        <TenSP>Chân váy Muse</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>299000.00</DonGia>
+        <ThanhTien>299000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT060" MaSP="SP020">
+        <TenSP>Khuyên tai Pearl</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Bạc</MauSac>
+        <SoLuong>1</SoLuong>
+        <DonGia>189000.00</DonGia>
+        <ThanhTien>189000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </HoaDon>
+</DanhSachHoaDon>

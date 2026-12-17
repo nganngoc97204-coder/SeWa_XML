@@ -1,0 +1,2129 @@
+﻿<html lang="vi">
+  <head>
+    <META http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeWa - Quản lý sản phẩm</title>
+    <style>
+
+                    * {
+                        box-sizing: border-box;
+                    }
+
+                    body {
+                        margin: 0;
+                        background: #f8f6f2;
+                        font-family: Arial, sans-serif;
+                        color: #252525;
+                    }
+
+                    .header {
+                        background: #1c1c1c;
+                        color: #ffffff;
+                        padding: 30px 6%;
+                        border-bottom: 4px solid #c5a572;
+                    }
+
+                    .brand {
+                        font-family: Georgia, serif;
+                        font-size: 38px;
+                        letter-spacing: 6px;
+                        color: #d9bd8e;
+                    }
+
+                    .subtitle {
+                        font-size: 13px;
+                        letter-spacing: 2px;
+                        margin-top: 6px;
+                    }
+
+                    .container {
+                        max-width: 1400px;
+                        margin: 35px auto;
+                        padding: 0 25px;
+                    }
+
+                    h1 {
+                        font-family: Georgia, serif;
+                        margin-bottom: 6px;
+                    }
+
+                    .description {
+                        color: #777777;
+                        margin-top: 0;
+                    }
+
+                    .statistics {
+                        display: grid;
+                        grid-template-columns: repeat(4, 1fr);
+                        gap: 18px;
+                        margin: 28px 0;
+                    }
+
+                    .stat-card {
+                        background: #ffffff;
+                        padding: 22px;
+                        border: 1px solid #e8e2d8;
+                        border-top: 3px solid #c5a572;
+                        border-radius: 12px;
+                    }
+
+                    .stat-label {
+                        font-size: 14px;
+                        color: #777777;
+                    }
+
+                    .stat-value {
+                        font-size: 30px;
+                        font-weight: bold;
+                        margin-top: 10px;
+                    }
+
+                    .product-card {
+                        background: #ffffff;
+                        border: 1px solid #e8e2d8;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        margin-bottom: 25px;
+                    }
+
+                    .product-header {
+                        padding: 22px;
+                        border-left: 4px solid #c5a572;
+                    }
+
+                    .product-code {
+                        color: #a17a3e;
+                        font-size: 14px;
+                        font-weight: bold;
+                    }
+
+                    .product-name {
+                        font-family: Georgia, serif;
+                        font-size: 25px;
+                        margin: 10px 0;
+                    }
+
+                    .product-info {
+                        font-size: 14px;
+                        color: #666666;
+                        line-height: 1.9;
+                    }
+
+                    .table-wrapper {
+                        overflow-x: auto;
+                    }
+
+                    table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        min-width: 850px;
+                    }
+
+                    th {
+                        background: #252525;
+                        color: #ffffff;
+                        padding: 15px;
+                        text-align: left;
+                        font-size: 13px;
+                    }
+
+                    td {
+                        padding: 15px;
+                        border-bottom: 1px solid #eeeeee;
+                        font-size: 14px;
+                    }
+
+                    tr:hover {
+                        background: #faf7f0;
+                    }
+
+                    .code {
+                        color: #a17a3e;
+                        font-weight: bold;
+                    }
+
+                    .price {
+                        color: #a17a3e;
+                        font-weight: bold;
+                    }
+
+                    .active {
+                        display: inline-block;
+                        background: #e5f2e9;
+                        color: #267345;
+                        padding: 6px 12px;
+                        border-radius: 20px;
+                        font-size: 12px;
+                    }
+
+                    .inactive {
+                        display: inline-block;
+                        background: #f5e4e4;
+                        color: #a52a2a;
+                        padding: 6px 12px;
+                        border-radius: 20px;
+                        font-size: 12px;
+                    }
+
+                    .stock-normal {
+                        color: #267345;
+                        font-weight: bold;
+                    }
+
+                    .stock-low {
+                        color: #d18b19;
+                        font-weight: bold;
+                    }
+
+                    .stock-empty {
+                        color: #c0392b;
+                        font-weight: bold;
+                    }
+
+                    .footer {
+                        text-align: center;
+                        color: #888888;
+                        font-size: 13px;
+                        padding: 25px;
+                    }
+
+                    @media (max-width: 900px) {
+                        .statistics {
+                            grid-template-columns: repeat(2, 1fr);
+                        }
+                    }
+
+                    @media (max-width: 500px) {
+                        .statistics {
+                            grid-template-columns: 1fr;
+                        }
+                    }
+
+                </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="brand">SeWa</div>
+      <div class="subtitle">
+                        FASHION MANAGEMENT SYSTEM
+                    </div>
+    </div>
+    <div class="container">
+      <h1>Quản lý sản phẩm</h1>
+      <p class="description">
+                        Tổng quan sản phẩm và biến thể thời trang SeWa
+                    </p>
+      <div class="statistics">
+        <div class="stat-card">
+          <div class="stat-label">
+                                Tổng sản phẩm
+                            </div>
+          <div class="stat-value">20</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">
+                                Tổng biến thể
+                            </div>
+          <div class="stat-value">60</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">
+                                Tổng số lượng tồn kho
+                            </div>
+          <div class="stat-value">1051</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">
+                                Biến thể sắp hết hàng
+                            </div>
+          <div class="stat-value">0</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP001
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM001</div>
+          <div class="product-name">Áo sơ mi lụa Aurora</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Lụa
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Áo sơ mi mềm mại, thanh lịch<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>57<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT001</td>
+                <td>S</td>
+                <td>Trắng</td>
+                <td>150.000
+                                                    đ
+                                                </td>
+                <td class="price">329.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">18</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT002</td>
+                <td>M</td>
+                <td>Trắng</td>
+                <td>150.000
+                                                    đ
+                                                </td>
+                <td class="price">329.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">19</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT003</td>
+                <td>L</td>
+                <td>Trắng</td>
+                <td>150.000
+                                                    đ
+                                                </td>
+                <td class="price">329.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">20</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP002
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM001</div>
+          <div class="product-name">Áo kiểu Bella</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Cotton pha
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Áo kiểu cổ vuông nữ tính<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>58<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT004</td>
+                <td>S</td>
+                <td>Hồng phấn</td>
+                <td>130.000
+                                                    đ
+                                                </td>
+                <td class="price">289.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">19</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT005</td>
+                <td>M</td>
+                <td>Hồng phấn</td>
+                <td>130.000
+                                                    đ
+                                                </td>
+                <td class="price">289.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">19</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT006</td>
+                <td>L</td>
+                <td>Hồng phấn</td>
+                <td>130.000
+                                                    đ
+                                                </td>
+                <td class="price">289.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">20</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP003
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM001</div>
+          <div class="product-name">Áo thun Essential</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Cotton
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Áo thun cơ bản, thoáng mát<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>59<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT007</td>
+                <td>S</td>
+                <td>Kem</td>
+                <td>80.000
+                                                    đ
+                                                </td>
+                <td class="price">199.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">20</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT008</td>
+                <td>M</td>
+                <td>Kem</td>
+                <td>80.000
+                                                    đ
+                                                </td>
+                <td class="price">199.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">19</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT009</td>
+                <td>L</td>
+                <td>Kem</td>
+                <td>80.000
+                                                    đ
+                                                </td>
+                <td class="price">199.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">20</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP004
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM002</div>
+          <div class="product-name">Quần tây Grace</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Tuyết mưa
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Quần tây ống rộng thanh lịch<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>59<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT010</td>
+                <td>S</td>
+                <td>Be</td>
+                <td>200.000
+                                                    đ
+                                                </td>
+                <td class="price">429.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">20</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT011</td>
+                <td>M</td>
+                <td>Be</td>
+                <td>200.000
+                                                    đ
+                                                </td>
+                <td class="price">429.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">19</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT012</td>
+                <td>L</td>
+                <td>Be</td>
+                <td>200.000
+                                                    đ
+                                                </td>
+                <td class="price">429.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">20</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP005
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM002</div>
+          <div class="product-name">Quần jeans Classic</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Denim
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Quần jeans dáng suông<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>59<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT013</td>
+                <td>S</td>
+                <td>Xanh denim</td>
+                <td>220.000
+                                                    đ
+                                                </td>
+                <td class="price">459.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">20</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT014</td>
+                <td>M</td>
+                <td>Xanh denim</td>
+                <td>220.000
+                                                    đ
+                                                </td>
+                <td class="price">459.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">19</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT015</td>
+                <td>L</td>
+                <td>Xanh denim</td>
+                <td>220.000
+                                                    đ
+                                                </td>
+                <td class="price">459.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">20</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP006
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM003</div>
+          <div class="product-name">Chân váy Luna</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Polyester
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Chân váy midi xếp ly<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>44<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT016</td>
+                <td>S</td>
+                <td>Kem</td>
+                <td>160.000
+                                                    đ
+                                                </td>
+                <td class="price">349.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT017</td>
+                <td>M</td>
+                <td>Kem</td>
+                <td>160.000
+                                                    đ
+                                                </td>
+                <td class="price">349.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">14</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT018</td>
+                <td>L</td>
+                <td>Kem</td>
+                <td>160.000
+                                                    đ
+                                                </td>
+                <td class="price">349.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP007
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM003</div>
+          <div class="product-name">Chân váy Muse</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Tuyết mưa
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Chân váy chữ A trẻ trung<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>44<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT019</td>
+                <td>S</td>
+                <td>Đen</td>
+                <td>140.000
+                                                    đ
+                                                </td>
+                <td class="price">299.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT020</td>
+                <td>M</td>
+                <td>Đen</td>
+                <td>140.000
+                                                    đ
+                                                </td>
+                <td class="price">299.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">14</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT021</td>
+                <td>L</td>
+                <td>Đen</td>
+                <td>140.000
+                                                    đ
+                                                </td>
+                <td class="price">299.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP008
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM004</div>
+          <div class="product-name">Đầm Rose</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Voan
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Đầm midi nữ tính<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>44<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT022</td>
+                <td>S</td>
+                <td>Hồng phấn</td>
+                <td>280.000
+                                                    đ
+                                                </td>
+                <td class="price">599.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT023</td>
+                <td>M</td>
+                <td>Hồng phấn</td>
+                <td>280.000
+                                                    đ
+                                                </td>
+                <td class="price">599.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">14</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT024</td>
+                <td>L</td>
+                <td>Hồng phấn</td>
+                <td>280.000
+                                                    đ
+                                                </td>
+                <td class="price">599.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP009
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM004</div>
+          <div class="product-name">Đầm Scarlet</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Satin
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Đầm dự tiệc sang trọng<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>44<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT025</td>
+                <td>S</td>
+                <td>Đỏ rượu</td>
+                <td>380.000
+                                                    đ
+                                                </td>
+                <td class="price">799.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT026</td>
+                <td>M</td>
+                <td>Đỏ rượu</td>
+                <td>380.000
+                                                    đ
+                                                </td>
+                <td class="price">799.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">14</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT027</td>
+                <td>L</td>
+                <td>Đỏ rượu</td>
+                <td>380.000
+                                                    đ
+                                                </td>
+                <td class="price">799.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP010
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM004</div>
+          <div class="product-name">Đầm Audrey</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Crepe
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Đầm công sở thanh lịch<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>44<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT028</td>
+                <td>S</td>
+                <td>Kem</td>
+                <td>260.000
+                                                    đ
+                                                </td>
+                <td class="price">549.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT029</td>
+                <td>M</td>
+                <td>Kem</td>
+                <td>260.000
+                                                    đ
+                                                </td>
+                <td class="price">549.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">14</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT030</td>
+                <td>L</td>
+                <td>Kem</td>
+                <td>260.000
+                                                    đ
+                                                </td>
+                <td class="price">549.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">15</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP011
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM005</div>
+          <div class="product-name">Blazer Victoria</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Tuyết mưa
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Áo blazer dáng hiện đại<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>35<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT031</td>
+                <td>S</td>
+                <td>Be</td>
+                <td>330.000
+                                                    đ
+                                                </td>
+                <td class="price">699.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">12</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT032</td>
+                <td>M</td>
+                <td>Be</td>
+                <td>330.000
+                                                    đ
+                                                </td>
+                <td class="price">699.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">11</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT033</td>
+                <td>L</td>
+                <td>Be</td>
+                <td>330.000
+                                                    đ
+                                                </td>
+                <td class="price">699.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">12</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP012
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM005</div>
+          <div class="product-name">Cardigan Lily</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Len dệt kim
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Áo khoác len mềm mại<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>35<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT034</td>
+                <td>S</td>
+                <td>Hồng phấn</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">12</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT035</td>
+                <td>M</td>
+                <td>Hồng phấn</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">11</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT036</td>
+                <td>L</td>
+                <td>Hồng phấn</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">12</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP013
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM006</div>
+          <div class="product-name">Set Chanelle</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Tweed
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Set áo khoác và chân váy<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>35<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT037</td>
+                <td>S</td>
+                <td>Kem</td>
+                <td>420.000
+                                                    đ
+                                                </td>
+                <td class="price">899.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">12</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT038</td>
+                <td>M</td>
+                <td>Kem</td>
+                <td>420.000
+                                                    đ
+                                                </td>
+                <td class="price">899.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">11</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT039</td>
+                <td>L</td>
+                <td>Kem</td>
+                <td>420.000
+                                                    đ
+                                                </td>
+                <td class="price">899.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">12</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP014
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM006</div>
+          <div class="product-name">Set Harmony</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Linen
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Set áo và quần đồng bộ<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>35<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT040</td>
+                <td>S</td>
+                <td>Be</td>
+                <td>300.000
+                                                    đ
+                                                </td>
+                <td class="price">649.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">12</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT041</td>
+                <td>M</td>
+                <td>Be</td>
+                <td>300.000
+                                                    đ
+                                                </td>
+                <td class="price">649.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">11</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT042</td>
+                <td>L</td>
+                <td>Be</td>
+                <td>300.000
+                                                    đ
+                                                </td>
+                <td class="price">649.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">12</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP015
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM007</div>
+          <div class="product-name">Túi xách Ruby</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Da PU
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Túi xách tay sang trọng<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>74<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT043</td>
+                <td>Free size</td>
+                <td>Đỏ rượu</td>
+                <td>230.000
+                                                    đ
+                                                </td>
+                <td class="price">499.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">25</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT044</td>
+                <td>Free size</td>
+                <td>Đen</td>
+                <td>230.000
+                                                    đ
+                                                </td>
+                <td class="price">499.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">24</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT045</td>
+                <td>Free size</td>
+                <td>Nâu</td>
+                <td>230.000
+                                                    đ
+                                                </td>
+                <td class="price">499.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">25</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP016
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM007</div>
+          <div class="product-name">Túi đeo vai Chloe</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Da PU
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Túi đeo vai tối giản<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>74<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT046</td>
+                <td>Free size</td>
+                <td>Kem</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">25</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT047</td>
+                <td>Free size</td>
+                <td>Đen</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">24</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT048</td>
+                <td>Free size</td>
+                <td>Be</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">25</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP017
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM008</div>
+          <div class="product-name">Giày cao gót Elegance</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Da tổng hợp
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Giày cao gót thanh lịch<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>53<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT049</td>
+                <td>36</td>
+                <td>Kem</td>
+                <td>260.000
+                                                    đ
+                                                </td>
+                <td class="price">549.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">18</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT050</td>
+                <td>37</td>
+                <td>Kem</td>
+                <td>260.000
+                                                    đ
+                                                </td>
+                <td class="price">549.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">17</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT051</td>
+                <td>38</td>
+                <td>Kem</td>
+                <td>260.000
+                                                    đ
+                                                </td>
+                <td class="price">549.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">18</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP018
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM008</div>
+          <div class="product-name">Giày búp bê Daisy</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Da tổng hợp
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Giày búp bê nữ tính<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>53<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT052</td>
+                <td>36</td>
+                <td>Be</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">18</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT053</td>
+                <td>37</td>
+                <td>Be</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">17</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT054</td>
+                <td>38</td>
+                <td>Be</td>
+                <td>180.000
+                                                    đ
+                                                </td>
+                <td class="price">399.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">18</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP019
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM009</div>
+          <div class="product-name">Khăn lụa Flora</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Lụa
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Khăn lụa họa tiết hoa<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>73<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT055</td>
+                <td>Free size</td>
+                <td>Hồng</td>
+                <td>60.000
+                                                    đ
+                                                </td>
+                <td class="price">159.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">24</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT056</td>
+                <td>Free size</td>
+                <td>Kem</td>
+                <td>60.000
+                                                    đ
+                                                </td>
+                <td class="price">159.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">24</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT057</td>
+                <td>Free size</td>
+                <td>Xanh</td>
+                <td>60.000
+                                                    đ
+                                                </td>
+                <td class="price">159.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">25</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-header">
+          <div class="product-code">
+                                    Mã sản phẩm:
+                                    SP020
+
+                                    |
+
+                                    Mã danh mục:
+                                    DM009</div>
+          <div class="product-name">Khuyên tai Pearl</div>
+          <div class="product-info"><strong>Chất liệu: </strong>Hợp kim và ngọc trai nhân tạo
+
+                                    |
+
+                                    <strong>Giới tính: </strong>Nữ<br><strong>Mô tả: </strong>Khuyên tai phong cách thanh lịch<br><strong>Ngày tạo: </strong>09
+                                    /
+                                    12
+                                    /
+                                    2026<br><strong>Số biến thể: </strong>3
+
+                                    |
+
+                                    <strong>Tổng tồn kho: </strong>72<br><strong>Trạng thái: </strong><span class="active">
+                                                Đang hoạt động
+                                            </span></div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã biến thể</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Giá nhập</th>
+                <th>Giá bán</th>
+                <th>Tồn kho</th>
+                <th>Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">BT058</td>
+                <td>Free size</td>
+                <td>Trắng</td>
+                <td>75.000
+                                                    đ
+                                                </td>
+                <td class="price">189.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">24</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">BT059</td>
+                <td>Free size</td>
+                <td>Vàng</td>
+                <td>75.000
+                                                    đ
+                                                </td>
+                <td class="price">189.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">24</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td class="code">BT060</td>
+                <td>Free size</td>
+                <td>Bạc</td>
+                <td>75.000
+                                                    đ
+                                                </td>
+                <td class="price">189.000
+                                                    đ
+                                                </td>
+                <td><span class="stock-normal">24</span></td>
+                <td><span class="active">
+                                                                Đang hoạt động
+                                                            </span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+                    SeWa - Hệ thống quản lý bán hàng thời trang
+                    | Công nghệ XML - XSLT
+                </div>
+  </body>
+</html>

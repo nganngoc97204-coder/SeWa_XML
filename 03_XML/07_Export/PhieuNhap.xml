@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachPhieuNhap>
+  <PhieuNhap MaPN="PN001" MaNCC="NCC001" MaNV="NV005">
+    <TenNhaCungCap>SeWa Textile</TenNhaCungCap>
+    <TenNhanVien>Võ Minh Khang</TenNhanVien>
+    <NgayNhap>2026-12-09T11:21:43.9498456</NgayNhap>
+    <TongTien>46800000.00</TongTien>
+    <TrangThai>Đã nhập hàng</TrangThai>
+    <GhiChu>Nhập áo và quần nữ</GhiChu>
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT001" MaSP="SP001">
+        <TenSP>Áo sơ mi lụa Aurora</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>150000.00</DonGiaNhap>
+        <ThanhTien>3000000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT002" MaSP="SP001">
+        <TenSP>Áo sơ mi lụa Aurora</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>150000.00</DonGiaNhap>
+        <ThanhTien>3000000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT003" MaSP="SP001">
+        <TenSP>Áo sơ mi lụa Aurora</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>150000.00</DonGiaNhap>
+        <ThanhTien>3000000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT004" MaSP="SP002">
+        <TenSP>Áo kiểu Bella</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>130000.00</DonGiaNhap>
+        <ThanhTien>2600000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT005" MaSP="SP002">
+        <TenSP>Áo kiểu Bella</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>130000.00</DonGiaNhap>
+        <ThanhTien>2600000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT006" MaSP="SP002">
+        <TenSP>Áo kiểu Bella</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>130000.00</DonGiaNhap>
+        <ThanhTien>2600000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT007" MaSP="SP003">
+        <TenSP>Áo thun Essential</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>80000.00</DonGiaNhap>
+        <ThanhTien>1600000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT008" MaSP="SP003">
+        <TenSP>Áo thun Essential</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>80000.00</DonGiaNhap>
+        <ThanhTien>1600000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT009" MaSP="SP003">
+        <TenSP>Áo thun Essential</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>80000.00</DonGiaNhap>
+        <ThanhTien>1600000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT010" MaSP="SP004">
+        <TenSP>Quần tây Grace</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>200000.00</DonGiaNhap>
+        <ThanhTien>4000000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT011" MaSP="SP004">
+        <TenSP>Quần tây Grace</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>200000.00</DonGiaNhap>
+        <ThanhTien>4000000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT012" MaSP="SP004">
+        <TenSP>Quần tây Grace</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>200000.00</DonGiaNhap>
+        <ThanhTien>4000000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT013" MaSP="SP005">
+        <TenSP>Quần jeans Classic</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Xanh denim</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>220000.00</DonGiaNhap>
+        <ThanhTien>4400000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT014" MaSP="SP005">
+        <TenSP>Quần jeans Classic</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Xanh denim</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>220000.00</DonGiaNhap>
+        <ThanhTien>4400000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT015" MaSP="SP005">
+        <TenSP>Quần jeans Classic</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Xanh denim</MauSac>
+        <SoLuong>20</SoLuong>
+        <DonGiaNhap>220000.00</DonGiaNhap>
+        <ThanhTien>4400000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </PhieuNhap>
+  <PhieuNhap MaPN="PN002" MaNCC="NCC002" MaNV="NV005">
+    <TenNhaCungCap>Muse Fashion</TenNhaCungCap>
+    <TenNhanVien>Võ Minh Khang</TenNhanVien>
+    <NgayNhap>2026-12-09T11:21:43.9498456</NgayNhap>
+    <TongTien>54900000.00</TongTien>
+    <TrangThai>Đã nhập hàng</TrangThai>
+    <GhiChu>Nhập chân váy và đầm nữ</GhiChu>
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT016" MaSP="SP006">
+        <TenSP>Chân váy Luna</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>160000.00</DonGiaNhap>
+        <ThanhTien>2400000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT017" MaSP="SP006">
+        <TenSP>Chân váy Luna</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>160000.00</DonGiaNhap>
+        <ThanhTien>2400000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT018" MaSP="SP006">
+        <TenSP>Chân váy Luna</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>160000.00</DonGiaNhap>
+        <ThanhTien>2400000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT019" MaSP="SP007">
+        <TenSP>Chân váy Muse</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>140000.00</DonGiaNhap>
+        <ThanhTien>2100000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT020" MaSP="SP007">
+        <TenSP>Chân váy Muse</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>140000.00</DonGiaNhap>
+        <ThanhTien>2100000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT021" MaSP="SP007">
+        <TenSP>Chân váy Muse</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>140000.00</DonGiaNhap>
+        <ThanhTien>2100000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT022" MaSP="SP008">
+        <TenSP>Đầm Rose</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>280000.00</DonGiaNhap>
+        <ThanhTien>4200000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT023" MaSP="SP008">
+        <TenSP>Đầm Rose</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>280000.00</DonGiaNhap>
+        <ThanhTien>4200000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT024" MaSP="SP008">
+        <TenSP>Đầm Rose</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>280000.00</DonGiaNhap>
+        <ThanhTien>4200000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT025" MaSP="SP009">
+        <TenSP>Đầm Scarlet</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>380000.00</DonGiaNhap>
+        <ThanhTien>5700000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT026" MaSP="SP009">
+        <TenSP>Đầm Scarlet</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>380000.00</DonGiaNhap>
+        <ThanhTien>5700000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT027" MaSP="SP009">
+        <TenSP>Đầm Scarlet</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>380000.00</DonGiaNhap>
+        <ThanhTien>5700000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT028" MaSP="SP010">
+        <TenSP>Đầm Audrey</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>260000.00</DonGiaNhap>
+        <ThanhTien>3900000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT029" MaSP="SP010">
+        <TenSP>Đầm Audrey</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>260000.00</DonGiaNhap>
+        <ThanhTien>3900000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT030" MaSP="SP010">
+        <TenSP>Đầm Audrey</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>15</SoLuong>
+        <DonGiaNhap>260000.00</DonGiaNhap>
+        <ThanhTien>3900000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </PhieuNhap>
+  <PhieuNhap MaPN="PN003" MaNCC="NCC003" MaNV="NV005">
+    <TenNhaCungCap>Elora Garment</TenNhaCungCap>
+    <TenNhanVien>Võ Minh Khang</TenNhanVien>
+    <NgayNhap>2026-12-09T11:21:43.9498456</NgayNhap>
+    <TongTien>44280000.00</TongTien>
+    <TrangThai>Đã nhập hàng</TrangThai>
+    <GhiChu>Nhập áo khoác và set thời trang</GhiChu>
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT031" MaSP="SP011">
+        <TenSP>Blazer Victoria</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>330000.00</DonGiaNhap>
+        <ThanhTien>3960000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT032" MaSP="SP011">
+        <TenSP>Blazer Victoria</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>330000.00</DonGiaNhap>
+        <ThanhTien>3960000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT033" MaSP="SP011">
+        <TenSP>Blazer Victoria</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>330000.00</DonGiaNhap>
+        <ThanhTien>3960000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT034" MaSP="SP012">
+        <TenSP>Cardigan Lily</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>2160000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT035" MaSP="SP012">
+        <TenSP>Cardigan Lily</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>2160000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT036" MaSP="SP012">
+        <TenSP>Cardigan Lily</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Hồng phấn</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>2160000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT037" MaSP="SP013">
+        <TenSP>Set Chanelle</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>420000.00</DonGiaNhap>
+        <ThanhTien>5040000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT038" MaSP="SP013">
+        <TenSP>Set Chanelle</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>420000.00</DonGiaNhap>
+        <ThanhTien>5040000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT039" MaSP="SP013">
+        <TenSP>Set Chanelle</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>420000.00</DonGiaNhap>
+        <ThanhTien>5040000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT040" MaSP="SP014">
+        <TenSP>Set Harmony</TenSP>
+        <KichThuoc>S</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>300000.00</DonGiaNhap>
+        <ThanhTien>3600000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT041" MaSP="SP014">
+        <TenSP>Set Harmony</TenSP>
+        <KichThuoc>M</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>300000.00</DonGiaNhap>
+        <ThanhTien>3600000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT042" MaSP="SP014">
+        <TenSP>Set Harmony</TenSP>
+        <KichThuoc>L</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>12</SoLuong>
+        <DonGiaNhap>300000.00</DonGiaNhap>
+        <ThanhTien>3600000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </PhieuNhap>
+  <PhieuNhap MaPN="PN004" MaNCC="NCC004" MaNV="NV005">
+    <TenNhaCungCap>Lumi Accessories</TenNhaCungCap>
+    <TenNhanVien>Võ Minh Khang</TenNhanVien>
+    <NgayNhap>2026-12-09T11:21:43.9498456</NgayNhap>
+    <TongTien>40875000.00</TongTien>
+    <TrangThai>Đã nhập hàng</TrangThai>
+    <GhiChu>Nhập túi xách và phụ kiện</GhiChu>
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT043" MaSP="SP015">
+        <TenSP>Túi xách Ruby</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Đỏ rượu</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>230000.00</DonGiaNhap>
+        <ThanhTien>5750000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT044" MaSP="SP015">
+        <TenSP>Túi xách Ruby</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>230000.00</DonGiaNhap>
+        <ThanhTien>5750000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT045" MaSP="SP015">
+        <TenSP>Túi xách Ruby</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Nâu</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>230000.00</DonGiaNhap>
+        <ThanhTien>5750000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT046" MaSP="SP016">
+        <TenSP>Túi đeo vai Chloe</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>4500000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT047" MaSP="SP016">
+        <TenSP>Túi đeo vai Chloe</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Đen</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>4500000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT048" MaSP="SP016">
+        <TenSP>Túi đeo vai Chloe</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>4500000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT055" MaSP="SP019">
+        <TenSP>Khăn lụa Flora</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Hồng</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>60000.00</DonGiaNhap>
+        <ThanhTien>1500000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT056" MaSP="SP019">
+        <TenSP>Khăn lụa Flora</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>60000.00</DonGiaNhap>
+        <ThanhTien>1500000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT057" MaSP="SP019">
+        <TenSP>Khăn lụa Flora</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Xanh</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>60000.00</DonGiaNhap>
+        <ThanhTien>1500000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT058" MaSP="SP020">
+        <TenSP>Khuyên tai Pearl</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Trắng</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>75000.00</DonGiaNhap>
+        <ThanhTien>1875000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT059" MaSP="SP020">
+        <TenSP>Khuyên tai Pearl</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Vàng</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>75000.00</DonGiaNhap>
+        <ThanhTien>1875000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT060" MaSP="SP020">
+        <TenSP>Khuyên tai Pearl</TenSP>
+        <KichThuoc>Free size</KichThuoc>
+        <MauSac>Bạc</MauSac>
+        <SoLuong>25</SoLuong>
+        <DonGiaNhap>75000.00</DonGiaNhap>
+        <ThanhTien>1875000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </PhieuNhap>
+  <PhieuNhap MaPN="PN005" MaNCC="NCC005" MaNV="NV005">
+    <TenNhaCungCap>Velora Shoes</TenNhaCungCap>
+    <TenNhanVien>Võ Minh Khang</TenNhanVien>
+    <NgayNhap>2026-12-09T11:21:43.9498456</NgayNhap>
+    <TongTien>23760000.00</TongTien>
+    <TrangThai>Đã nhập hàng</TrangThai>
+    <GhiChu>Nhập giày dép nữ</GhiChu>
+    <DanhSachChiTiet>
+      <ChiTiet MaBT="BT049" MaSP="SP017">
+        <TenSP>Giày cao gót Elegance</TenSP>
+        <KichThuoc>36</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>18</SoLuong>
+        <DonGiaNhap>260000.00</DonGiaNhap>
+        <ThanhTien>4680000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT050" MaSP="SP017">
+        <TenSP>Giày cao gót Elegance</TenSP>
+        <KichThuoc>37</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>18</SoLuong>
+        <DonGiaNhap>260000.00</DonGiaNhap>
+        <ThanhTien>4680000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT051" MaSP="SP017">
+        <TenSP>Giày cao gót Elegance</TenSP>
+        <KichThuoc>38</KichThuoc>
+        <MauSac>Kem</MauSac>
+        <SoLuong>18</SoLuong>
+        <DonGiaNhap>260000.00</DonGiaNhap>
+        <ThanhTien>4680000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT052" MaSP="SP018">
+        <TenSP>Giày búp bê Daisy</TenSP>
+        <KichThuoc>36</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>18</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>3240000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT053" MaSP="SP018">
+        <TenSP>Giày búp bê Daisy</TenSP>
+        <KichThuoc>37</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>18</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>3240000.00</ThanhTien>
+      </ChiTiet>
+      <ChiTiet MaBT="BT054" MaSP="SP018">
+        <TenSP>Giày búp bê Daisy</TenSP>
+        <KichThuoc>38</KichThuoc>
+        <MauSac>Be</MauSac>
+        <SoLuong>18</SoLuong>
+        <DonGiaNhap>180000.00</DonGiaNhap>
+        <ThanhTien>3240000.00</ThanhTien>
+      </ChiTiet>
+    </DanhSachChiTiet>
+  </PhieuNhap>
+</DanhSachPhieuNhap>

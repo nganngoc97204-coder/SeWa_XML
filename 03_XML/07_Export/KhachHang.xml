@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DanhSachKhachHang>
+  <KhachHang MaKH="KH001">
+    <HoTen>Nguyễn Hà My</HoTen>
+    <SoDienThoai>0000000101</SoDienThoai>
+    <Email>hamy@example.com</Email>
+    <DiemTichLuy>166</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH002">
+    <HoTen>Trần Ngọc Anh</HoTen>
+    <SoDienThoai>0000000102</SoDienThoai>
+    <Email>ngocanh@example.com</Email>
+    <DiemTichLuy>73</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH003">
+    <HoTen>Lê Phương Thảo</HoTen>
+    <SoDienThoai>0000000103</SoDienThoai>
+    <Email>phuongthao@example.com</Email>
+    <DiemTichLuy>128</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH004">
+    <HoTen>Phạm Bảo Trâm</HoTen>
+    <SoDienThoai>0000000104</SoDienThoai>
+    <Email>baotram@example.com</Email>
+    <DiemTichLuy>59</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH005">
+    <HoTen>Võ Khánh Vy</HoTen>
+    <SoDienThoai>0000000105</SoDienThoai>
+    <Email>khanhvy@example.com</Email>
+    <DiemTichLuy>139</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH006">
+    <HoTen>Đặng Minh Châu</HoTen>
+    <SoDienThoai>0000000106</SoDienThoai>
+    <Email>minhchau@example.com</Email>
+    <DiemTichLuy>67</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH007">
+    <HoTen>Bùi Thanh Hằng</HoTen>
+    <SoDienThoai>0000000107</SoDienThoai>
+    <Email>thanhhang@example.com</Email>
+    <DiemTichLuy>100</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH008">
+    <HoTen>Hoàng Tú Anh</HoTen>
+    <SoDienThoai>0000000108</SoDienThoai>
+    <Email>tuanh@example.com</Email>
+    <DiemTichLuy>64</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH009">
+    <HoTen>Đỗ Quỳnh Như</HoTen>
+    <SoDienThoai>0000000109</SoDienThoai>
+    <Email>quynhnhu@example.com</Email>
+    <DiemTichLuy>65</DiemTichLuy>
+  </KhachHang>
+  <KhachHang MaKH="KH010">
+    <HoTen>Ngô Gia Linh</HoTen>
+    <SoDienThoai>0000000110</SoDienThoai>
+    <Email>gialinh@example.com</Email>
+    <DiemTichLuy>54</DiemTichLuy>
+  </KhachHang>
+</DanhSachKhachHang>

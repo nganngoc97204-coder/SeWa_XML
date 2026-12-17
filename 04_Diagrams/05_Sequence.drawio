@@ -1,0 +1,144 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="ATUAYL1knJk-PvjORqLD">
+    <mxGraphModel dx="1197" dy="968" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="U" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=seqActorStick;verticalAlign=bottom;align=center;spacingBottom=4;size=90;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="Người sử dụng" vertex="1">
+          <mxGeometry height="931" width="100.27" x="70" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="F" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;fontStyle=1;" value="Windows Forms" vertex="1">
+          <mxGeometry height="931" width="136.12" x="258.41" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="X" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;fontStyle=1;" value="Xử lý XML/XSD" vertex="1">
+          <mxGeometry height="931" width="128.35" x="452.98" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="S" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;fontStyle=1;" value="SQL Server" vertex="1">
+          <mxGeometry height="931" width="104.26" x="621.34" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="alt" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;fontStyle=1;fontSize=13;width=50;height=22;fillColor=#F2F4F7;strokeColor=#B8C0CC;fontColor=#1B1F24;" value="alt" vertex="1">
+          <mxGeometry height="621" width="711.59" x="42" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_condition" parent="alt" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="[XML không hợp lệ]" vertex="1">
+          <mxGeometry height="22" width="122.01" x="58" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_else" parent="alt" style="line;strokeWidth=1;dashed=1;fillColor=none;html=1;strokeColor=#B8C0CC;" vertex="1">
+          <mxGeometry height="8" width="711.59" y="81" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_else_condition" parent="alt" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="[XML hợp lệ]" vertex="1">
+          <mxGeometry height="20" width="82.98" x="8" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="loop" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;fontStyle=1;fontSize=13;width=50;height=22;fillColor=#F2F4F7;strokeColor=#B8C0CC;fontColor=#1B1F24;" value="loop" vertex="1">
+          <mxGeometry height="365" width="503.19" x="240.41" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="loop_condition" parent="loop" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="[Từng danh mục]" vertex="1">
+          <mxGeometry height="22" width="107.55" x="58" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;fontStyle=1;fontSize=13;width=50;height=22;fillColor=#F2F4F7;strokeColor=#B8C0CC;fontColor=#1B1F24;" value="alt" vertex="1">
+          <mxGeometry height="219" width="483.19" x="250.41" y="623" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_condition_2" parent="alt_2" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="[Mã đã tồn tại]" vertex="1">
+          <mxGeometry height="22" width="92.38" x="58" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_else_2" parent="alt_2" style="line;strokeWidth=1;dashed=1;fillColor=none;html=1;strokeColor=#B8C0CC;" vertex="1">
+          <mxGeometry height="8" width="483.19" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_else_condition_2" parent="alt_2" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#1B1F24;" value="[Mã chưa tồn tại]" vertex="1">
+          <mxGeometry height="20" width="106.11" x="8" y="113" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" edge="1" parent="1" source="U" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="F" value="Chọn nhập dữ liệu XML">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="223.3" y="155" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg2" edge="1" parent="1" source="U" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="F" value="Chọn tệp XML danh mục">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="223.3" y="194" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg3" edge="1" parent="1" source="F" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="X" value="Kiểm tra XML theo XSD">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="421.81" y="233" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg4" edge="1" parent="1" source="X" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="F" value="Kết quả kiểm tra">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="421.81" y="272" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg5" edge="1" parent="1" source="F" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="U" value="Thông báo lỗi, không nhập">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="223.3" y="359" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg6" edge="1" parent="1" source="F" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="X" value="Đọc danh sách danh mục">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="421.81" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg7" edge="1" parent="1" source="X" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="F" value="Dữ liệu danh mục">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="421.81" y="469" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg8" edge="1" parent="1" source="F" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="S" value="Kiểm tra mã danh mục">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="499.97" y="556" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg9" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="F" value="Kết quả kiểm tra mã">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="499.97" y="595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg10" edge="1" parent="1" source="F" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;align=left;spacingLeft=4;" target="F" value="Bỏ qua bản ghi trùng">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="356.47" y="682" />
+              <mxPoint x="356.47" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg11" edge="1" parent="1" source="F" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;" target="S" value="Thêm danh mục">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="499.97" y="779" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg12" edge="1" parent="1" source="S" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="F" value="Kết quả thêm">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="499.97" y="818" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg13" edge="1" parent="1" source="F" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#5A626E;fontColor=#1B1F24;fontSize=13;labelBackgroundColor=none;dashed=1;" target="U" value="Thông báo số bản ghi đã thêm">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="223.3" y="897" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="27vO0CymPNmK4OBO1TFt">
+    <mxGraphModel dx="1319" dy="1067" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;fontStyle=1;fontSize=20;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;fontSize=20;" value="SƠ ĐỒ USE CASE – HỆ THỐNG SEWA" vertex="1">
+          <mxGeometry height="40" width="850" as="geometry" />
+        </mxCell>
+        <mxCell id="sys" parent="1" style="swimlane;startSize=35;fillColor=#F5F8FC;swimlaneFillColor=#FFFFFF;strokeColor=#64748B;fontStyle=1;pointerEvents=0;html=1;whiteSpace=wrap;fontSize=14;" value="Ứng dụng SeWa – Windows Forms" vertex="1">
+          <mxGeometry height="490" width="650" x="180" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc0" parent="sys" style="ellipse;fillColor=#EEF4FF;strokeColor=#7394C8;html=1;whiteSpace=wrap;fontSize=14;" value="Kiểm tra kết nối SQL Server" vertex="1">
+          <mxGeometry height="52" width="230" x="45" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="sys" style="ellipse;fillColor=#EEF4FF;strokeColor=#7394C8;html=1;whiteSpace=wrap;fontSize=14;" value="Đọc và xem dữ liệu XML" vertex="1">
+          <mxGeometry height="52" width="230" x="45" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="sys" style="ellipse;fillColor=#EEF4FF;strokeColor=#7394C8;html=1;whiteSpace=wrap;fontSize=14;" value="Kiểm tra XML theo XSD" vertex="1">
+          <mxGeometry height="52" width="230" x="45" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="sys" style="ellipse;fillColor=#EEF4FF;strokeColor=#7394C8;html=1;whiteSpace=wrap;fontSize=14;" value="Chuyển đổi XML sang HTML" vertex="1">
+          <mxGeometry height="52" width="230" x="45" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="sys" style="ellipse;fillColor=#EEF4FF;strokeColor=#7394C8;html=1;whiteSpace=wrap;fontSize=14;" value="Xuất dữ liệu ra XML" vertex="1">
+          <mxGeometry height="52" width="230" x="75" y="337" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="sys" style="ellipse;fillColor=#EEF4FF;strokeColor=#7394C8;html=1;whiteSpace=wrap;fontSize=14;" value="Nhập dữ liệu từ XML" vertex="1">
+          <mxGeometry height="52" width="230" x="45" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="validate" parent="sys" style="ellipse;fillColor=#F0FDF4;strokeColor=#65A38B;html=1;whiteSpace=wrap;fontSize=14;" value="Xác thực dữ liệu nhập" vertex="1">
+          <mxGeometry height="52" width="230" x="365" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="sys" source="uc5" style="html=1;dashed=1;endArrow=open;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;" target="validate" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;whiteSpace=wrap;fontSize=14;labelPerimeter=1;" value="Người sử dụng" vertex="1">
+          <mxGeometry height="85" width="45" x="55" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="base" parent="1" style="swimlane;startSize=35;fillColor=#F5F8FC;swimlaneFillColor=#FFFFFF;strokeColor=#64748B;fontStyle=1;pointerEvents=0;html=1;whiteSpace=wrap;fontSize=14;" value="Công cụ BaseX (độc lập)" vertex="1">
+          <mxGeometry height="150" width="650" x="180" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="xp" parent="base" style="ellipse;fillColor=#F3EEFF;strokeColor=#A78BFA;html=1;whiteSpace=wrap;fontSize=14;" value="Truy vấn XPath" vertex="1">
+          <mxGeometry height="52" width="230" x="45" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="xq" parent="base" style="ellipse;fillColor=#F3EEFF;strokeColor=#A78BFA;html=1;whiteSpace=wrap;fontSize=14;" value="Truy vấn XQuery" vertex="1">
+          <mxGeometry height="52" width="230" x="365" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="actor" style="html=1;endArrow=none;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="uc0" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="actor" style="html=1;endArrow=none;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="uc1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="actor" style="html=1;endArrow=none;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="uc2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="actor" style="html=1;endArrow=none;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="uc3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="actor" style="html=1;endArrow=none;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="uc4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="actor" style="html=1;endArrow=none;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="uc5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="actor" style="html=1;endArrow=none;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="xp" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="actor" style="html=1;endArrow=none;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="xq" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

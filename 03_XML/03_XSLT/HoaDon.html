@@ -1,0 +1,1278 @@
+﻿<html lang="vi">
+  <head>
+    <META http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeWa - Quản lý hóa đơn</title>
+    <style>
+
+                    * {
+                        box-sizing: border-box;
+                    }
+
+                    body {
+                        margin: 0;
+                        background: #f8f6f2;
+                        font-family: Arial, sans-serif;
+                        color: #252525;
+                    }
+
+                    .header {
+                        background: #1c1c1c;
+                        color: #ffffff;
+                        padding: 30px 6%;
+                        border-bottom: 4px solid #c5a572;
+                    }
+
+                    .brand {
+                        font-family: Georgia, serif;
+                        font-size: 38px;
+                        letter-spacing: 6px;
+                        color: #d9bd8e;
+                    }
+
+                    .subtitle {
+                        font-size: 13px;
+                        letter-spacing: 2px;
+                        margin-top: 6px;
+                    }
+
+                    .container {
+                        max-width: 1400px;
+                        margin: 35px auto;
+                        padding: 0 25px;
+                    }
+
+                    h1 {
+                        font-family: Georgia, serif;
+                        margin-bottom: 6px;
+                    }
+
+                    .description {
+                        color: #777777;
+                        margin-top: 0;
+                    }
+
+                    .statistics {
+                        display: grid;
+                        grid-template-columns: repeat(4, 1fr);
+                        gap: 18px;
+                        margin: 28px 0;
+                    }
+
+                    .stat-card {
+                        background: #ffffff;
+                        padding: 22px;
+                        border: 1px solid #e8e2d8;
+                        border-top: 3px solid #c5a572;
+                        border-radius: 12px;
+                    }
+
+                    .stat-label {
+                        font-size: 14px;
+                        color: #777777;
+                    }
+
+                    .stat-value {
+                        font-size: 28px;
+                        font-weight: bold;
+                        margin-top: 10px;
+                    }
+
+                    .invoice {
+                        background: #ffffff;
+                        border: 1px solid #e8e2d8;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        margin-bottom: 28px;
+                    }
+
+                    .invoice-header {
+                        padding: 24px;
+                        border-left: 4px solid #c5a572;
+                    }
+
+                    .invoice-title {
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        flex-wrap: wrap;
+                        gap: 10px;
+                        margin-bottom: 18px;
+                    }
+
+                    .invoice-code {
+                        font-family: Georgia, serif;
+                        font-size: 26px;
+                        color: #a17a3e;
+                        font-weight: bold;
+                    }
+
+                    .information {
+                        display: grid;
+                        grid-template-columns: repeat(2, 1fr);
+                        gap: 14px;
+                        font-size: 14px;
+                        color: #555555;
+                    }
+
+                    .status {
+                        display: inline-block;
+                        padding: 8px 15px;
+                        border-radius: 20px;
+                        font-size: 13px;
+                    }
+
+                    .paid {
+                        background: #e5f1e9;
+                        color: #24734b;
+                    }
+
+                    .cancelled {
+                        background: #f8e5e5;
+                        color: #b33b3b;
+                    }
+
+                    .pending {
+                        background: #f5ecd9;
+                        color: #96703a;
+                    }
+
+                    .table-wrapper {
+                        overflow-x: auto;
+                    }
+
+                    table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        min-width: 900px;
+                    }
+
+                    th {
+                        background: #252525;
+                        color: #ffffff;
+                        padding: 15px;
+                        text-align: left;
+                        font-size: 13px;
+                    }
+
+                    td {
+                        padding: 15px;
+                        border-bottom: 1px solid #eeeeee;
+                        font-size: 14px;
+                    }
+
+                    tr:hover {
+                        background: #faf7f0;
+                    }
+
+                    .code {
+                        color: #a17a3e;
+                        font-weight: bold;
+                    }
+
+                    .product-name {
+                        font-weight: bold;
+                    }
+
+                    .money {
+                        text-align: right;
+                        white-space: nowrap;
+                    }
+
+                    .summary {
+                        display: flex;
+                        justify-content: flex-end;
+                        background: #faf8f4;
+                        padding: 24px;
+                    }
+
+                    .summary-box {
+                        width: 380px;
+                        max-width: 100%;
+                    }
+
+                    .summary-row {
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 15px;
+                        padding: 10px 0;
+                        font-size: 15px;
+                    }
+
+                    .discount {
+                        color: #a17a3e;
+                    }
+
+                    .total {
+                        border-top: 1px solid #d9bd8e;
+                        margin-top: 10px;
+                        padding-top: 16px;
+                        font-size: 22px;
+                        font-weight: bold;
+                        color: #a17a3e;
+                    }
+
+                    .note {
+                        padding: 15px 24px;
+                        color: #777777;
+                        font-size: 13px;
+                    }
+
+                    .empty {
+                        background: #ffffff;
+                        padding: 30px;
+                        text-align: center;
+                        border-radius: 12px;
+                    }
+
+                    .footer {
+                        text-align: center;
+                        color: #888888;
+                        font-size: 13px;
+                        padding: 25px;
+                    }
+
+                    @media (max-width: 900px) {
+                        .statistics {
+                            grid-template-columns: repeat(2, 1fr);
+                        }
+                    }
+
+                    @media (max-width: 500px) {
+                        .statistics,
+                        .information {
+                            grid-template-columns: 1fr;
+                        }
+                    }
+
+                </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="brand">SeWa</div>
+      <div class="subtitle">
+                        FASHION MANAGEMENT SYSTEM
+                    </div>
+    </div>
+    <div class="container">
+      <h1>Quản lý hóa đơn</h1>
+      <p class="description">
+                        Tổng quan hoạt động bán hàng
+                        trong hệ thống SeWa
+                    </p>
+      <div class="statistics">
+        <div class="stat-card">
+          <div class="stat-label">
+                                Tổng hóa đơn
+                            </div>
+          <div class="stat-value">15</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">
+                                Đã thanh toán
+                            </div>
+          <div class="stat-value">15</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">
+                                Tổng doanh thu
+                            </div>
+          <div class="stat-value">10.287.000 đ</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">
+                                Tổng giảm giá đã thanh toán
+                            </div>
+          <div class="stat-value">337.000 đ</div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD002</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Trần Ngọc Anh (KH002)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Tiền mặt</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP001</td>
+                <td class="code">BT002</td>
+                <td class="product-name">Áo sơ mi lụa Aurora</td>
+                <td>M</td>
+                <td>Trắng</td>
+                <td>1</td>
+                <td class="money">329.000 đ</td>
+                <td class="money code">329.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP004</td>
+                <td class="code">BT011</td>
+                <td class="product-name">Quần tây Grace</td>
+                <td>M</td>
+                <td>Be</td>
+                <td>1</td>
+                <td class="money">429.000 đ</td>
+                <td class="money code">429.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>758.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>20.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>738.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD003</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Lê Phương Thảo (KH003)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Chuyển khoản</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP002</td>
+                <td class="code">BT005</td>
+                <td class="product-name">Áo kiểu Bella</td>
+                <td>M</td>
+                <td>Hồng phấn</td>
+                <td>1</td>
+                <td class="money">289.000 đ</td>
+                <td class="money code">289.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP006</td>
+                <td class="code">BT017</td>
+                <td class="product-name">Chân váy Luna</td>
+                <td>M</td>
+                <td>Kem</td>
+                <td>1</td>
+                <td class="money">349.000 đ</td>
+                <td class="money code">349.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>638.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>30.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>608.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD004</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Phạm Bảo Trâm (KH004)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Thẻ</div>
+            <div><strong>Số dòng sản phẩm: </strong>1</div>
+            <div><strong>Tổng số lượng: </strong>1</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP008</td>
+                <td class="code">BT023</td>
+                <td class="product-name">Đầm Rose</td>
+                <td>M</td>
+                <td>Hồng phấn</td>
+                <td>1</td>
+                <td class="money">599.000 đ</td>
+                <td class="money code">599.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>599.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>0 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>599.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD005</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Võ Khánh Vy (KH005)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Tiền mặt</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP009</td>
+                <td class="code">BT026</td>
+                <td class="product-name">Đầm Scarlet</td>
+                <td>M</td>
+                <td>Đỏ rượu</td>
+                <td>1</td>
+                <td class="money">799.000 đ</td>
+                <td class="money code">799.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP020</td>
+                <td class="code">BT058</td>
+                <td class="product-name">Khuyên tai Pearl</td>
+                <td>Free size</td>
+                <td>Trắng</td>
+                <td>1</td>
+                <td class="money">189.000 đ</td>
+                <td class="money code">189.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>988.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>50.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>938.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD006</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Đặng Minh Châu (KH006)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Chuyển khoản</div>
+            <div><strong>Số dòng sản phẩm: </strong>1</div>
+            <div><strong>Tổng số lượng: </strong>1</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP011</td>
+                <td class="code">BT032</td>
+                <td class="product-name">Blazer Victoria</td>
+                <td>M</td>
+                <td>Be</td>
+                <td>1</td>
+                <td class="money">699.000 đ</td>
+                <td class="money code">699.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>699.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>20.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>679.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD007</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Bùi Thanh Hằng (KH007)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Thẻ</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP013</td>
+                <td class="code">BT038</td>
+                <td class="product-name">Set Chanelle</td>
+                <td>M</td>
+                <td>Kem</td>
+                <td>1</td>
+                <td class="money">899.000 đ</td>
+                <td class="money code">899.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP019</td>
+                <td class="code">BT055</td>
+                <td class="product-name">Khăn lụa Flora</td>
+                <td>Free size</td>
+                <td>Hồng</td>
+                <td>1</td>
+                <td class="money">159.000 đ</td>
+                <td class="money code">159.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>1.058.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>50.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>1.008.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD008</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Hoàng Tú Anh (KH008)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Tiền mặt</div>
+            <div><strong>Số dòng sản phẩm: </strong>1</div>
+            <div><strong>Tổng số lượng: </strong>1</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP014</td>
+                <td class="code">BT041</td>
+                <td class="product-name">Set Harmony</td>
+                <td>M</td>
+                <td>Be</td>
+                <td>1</td>
+                <td class="money">649.000 đ</td>
+                <td class="money code">649.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>649.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>0 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>649.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD009</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Đỗ Quỳnh Như (KH009)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Chuyển khoản</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP015</td>
+                <td class="code">BT044</td>
+                <td class="product-name">Túi xách Ruby</td>
+                <td>Free size</td>
+                <td>Đen</td>
+                <td>1</td>
+                <td class="money">499.000 đ</td>
+                <td class="money code">499.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP020</td>
+                <td class="code">BT059</td>
+                <td class="product-name">Khuyên tai Pearl</td>
+                <td>Free size</td>
+                <td>Vàng</td>
+                <td>1</td>
+                <td class="money">189.000 đ</td>
+                <td class="money code">189.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>688.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>30.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>658.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD010</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Ngô Gia Linh (KH010)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Thẻ</div>
+            <div><strong>Số dòng sản phẩm: </strong>1</div>
+            <div><strong>Tổng số lượng: </strong>1</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP017</td>
+                <td class="code">BT050</td>
+                <td class="product-name">Giày cao gót Elegance</td>
+                <td>37</td>
+                <td>Kem</td>
+                <td>1</td>
+                <td class="money">549.000 đ</td>
+                <td class="money code">549.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>549.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>0 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>549.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD011</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong> ()</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Tiền mặt</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP003</td>
+                <td class="code">BT008</td>
+                <td class="product-name">Áo thun Essential</td>
+                <td>M</td>
+                <td>Kem</td>
+                <td>1</td>
+                <td class="money">199.000 đ</td>
+                <td class="money code">199.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP005</td>
+                <td class="code">BT014</td>
+                <td class="product-name">Quần jeans Classic</td>
+                <td>M</td>
+                <td>Xanh denim</td>
+                <td>1</td>
+                <td class="money">459.000 đ</td>
+                <td class="money code">459.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>658.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>20.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>638.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD012</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Nguyễn Hà My (KH001)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Chuyển khoản</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP012</td>
+                <td class="code">BT035</td>
+                <td class="product-name">Cardigan Lily</td>
+                <td>M</td>
+                <td>Hồng phấn</td>
+                <td>1</td>
+                <td class="money">399.000 đ</td>
+                <td class="money code">399.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP016</td>
+                <td class="code">BT047</td>
+                <td class="product-name">Túi đeo vai Chloe</td>
+                <td>Free size</td>
+                <td>Đen</td>
+                <td>1</td>
+                <td class="money">399.000 đ</td>
+                <td class="money code">399.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>798.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>30.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>768.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD013</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Lê Phương Thảo (KH003)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Tiền mặt</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP010</td>
+                <td class="code">BT029</td>
+                <td class="product-name">Đầm Audrey</td>
+                <td>M</td>
+                <td>Kem</td>
+                <td>1</td>
+                <td class="money">549.000 đ</td>
+                <td class="money code">549.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP019</td>
+                <td class="code">BT056</td>
+                <td class="product-name">Khăn lụa Flora</td>
+                <td>Free size</td>
+                <td>Kem</td>
+                <td>1</td>
+                <td class="money">159.000 đ</td>
+                <td class="money code">159.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>708.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>20.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>688.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD014</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong> ()</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Tiền mặt</div>
+            <div><strong>Số dòng sản phẩm: </strong>1</div>
+            <div><strong>Tổng số lượng: </strong>1</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP018</td>
+                <td class="code">BT053</td>
+                <td class="product-name">Giày búp bê Daisy</td>
+                <td>37</td>
+                <td>Be</td>
+                <td>1</td>
+                <td class="money">399.000 đ</td>
+                <td class="money code">399.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>399.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>0 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>399.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD015</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Võ Khánh Vy (KH005)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:35</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Thẻ</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>2</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP007</td>
+                <td class="code">BT020</td>
+                <td class="product-name">Chân váy Muse</td>
+                <td>M</td>
+                <td>Đen</td>
+                <td>1</td>
+                <td class="money">299.000 đ</td>
+                <td class="money code">299.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP020</td>
+                <td class="code">BT060</td>
+                <td class="product-name">Khuyên tai Pearl</td>
+                <td>Free size</td>
+                <td>Bạc</td>
+                <td>1</td>
+                <td class="money">189.000 đ</td>
+                <td class="money code">189.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>488.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>20.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>468.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="invoice">
+        <div class="invoice-header">
+          <div class="invoice-title">
+            <div class="invoice-code">
+
+                                        Hóa đơn
+                                         HD001</div><span class="status paid">
+                                                Đã thanh toán
+                                            </span></div>
+          <div class="information">
+            <div><strong>Khách hàng: </strong>Nguyễn Hà My (KH001)</div>
+            <div><strong>Nhân viên: </strong>Lê Bảo Ngọc (NV003)</div>
+            <div><strong>Ngày lập: </strong>09/12/2026 - 11:27</div>
+            <div><strong>
+                                            Phương thức thanh toán:
+                                        </strong> Tiền mặt</div>
+            <div><strong>Số dòng sản phẩm: </strong>2</div>
+            <div><strong>Tổng số lượng: </strong>3</div>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Mã sản phẩm</th>
+                <th>Mã biến thể</th>
+                <th>Tên sản phẩm</th>
+                <th>Kích thước</th>
+                <th>Màu sắc</th>
+                <th>Số lượng</th>
+                <th class="money">Đơn giá</th>
+                <th class="money">Thành tiền</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td class="code">SP001</td>
+                <td class="code">BT001</td>
+                <td class="product-name">Áo sơ mi lụa Aurora</td>
+                <td>S</td>
+                <td>Trắng</td>
+                <td>2</td>
+                <td class="money">329.000 đ</td>
+                <td class="money code">658.000 đ</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td class="code">SP002</td>
+                <td class="code">BT004</td>
+                <td class="product-name">Áo kiểu Bella</td>
+                <td>S</td>
+                <td>Hồng phấn</td>
+                <td>1</td>
+                <td class="money">289.000 đ</td>
+                <td class="money code">289.000 đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="summary">
+          <div class="summary-box">
+            <div class="summary-row"><span>Tổng tiền</span><span>947.000 đ</span></div>
+            <div class="summary-row discount"><span>Giảm giá</span><span>47.000 đ</span></div>
+            <div class="summary-row total"><span>Thành tiền</span><span>900.000 đ</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+
+                    SeWa - Hệ thống quản lý bán hàng thời trang
+                    | Công nghệ XML - XSLT
+
+                </div>
+  </body>
+</html>
